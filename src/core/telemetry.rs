@@ -115,7 +115,7 @@ const PUBLIC_TOOL_NAMES: &str = "
     compose conda config consul convert corepack cosign coverage cp crontab crystal csvkit ctags
     ctest curl cursor cut cypress dart date defaults deno deps df diff dig direnv discover dlv
     dmesg dnf docker docker-buildx docker-compose doctl dotnet dpkg drush du duckdb echo ecs
-    eksctl elixir emulator entr env erl err esbuild eslint exa expo export eza fail2ban-client
+    eksctl elixir emulator entr env erl err esbuild eslint evolve exa expo export eza fail2ban-client
     fastlane fd ffmpeg find firebase fish flake8 flatpak flutter flux fly flyctl fnm
     format free fzf g++ gain gcc gcloud gdb gem gemini gh ghc git git-lfs gitleaks glab go gofmt
     golangci-lint goose gopls gpg gradle gradlew grep grpcurl gron grype gsutil gt gunzip gzip

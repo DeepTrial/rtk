@@ -320,6 +320,7 @@ const RUST_HANDLED_COMMANDS: &[&str] = &[
     "bypass",
     "verify",
     "learn",
+    "evolve",
 ];
 
 pub fn is_rtk_reserved_command(name: &str) -> bool {
